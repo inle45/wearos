@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rolex Watch Face</string>
+    <string name="app_description">Classic Rolex-inspired watch face for Wear OS</string>
+    <string name="watch_face_name">Rolex Classic</string>
+    <string name="config_label">Watch Face Settings</string>
+</resources>

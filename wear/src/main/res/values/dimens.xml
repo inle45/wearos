@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hand Widths -->
+    <dimen name="hand_width_hour">8dp</dimen>
+    <dimen name="hand_width_minute">6dp</dimen>
+    <dimen name="hand_width_second">3dp</dimen>
+
+    <!-- Hand Lengths (as percentage of center to edge, 100 = edge) -->
+    <dimen name="hand_length_hour">40%</dimen>
+    <dimen name="hand_length_minute">55%</dimen>
+    <dimen name="hand_length_second">60%</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_hour_markers">24sp</dimen>
+    <dimen name="text_size_date">14sp</dimen>
+
+    <!-- Complication Sizes -->
+    <dimen name="complication_radius">30dp</dimen>
+    <dimen name="complication_text_size">12sp</dimen>
+
+    <!-- Stroke Widths -->
+    <dimen name="stroke_width_default">1dp</dimen>
+    <dimen name="stroke_width_hand">1.5dp</dimen>
+
+    <!-- Center Circle -->
+    <dimen name="center_circle_radius">4dp</dimen>
+</resources>
