@@ -5,11 +5,11 @@ plugins {
 
 android {
     namespace = "com.example.rolex.wear"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
     }
 
     buildTypes {
